@@ -1,18 +1,6 @@
 {
     "paylasimlar": [
         {
-            "id": "1",
-            "kaynak_id": "m428698499",
-            "tur": "POST",
-            "tarih": "2026-11-15 17:55:00",
-            "durum": "yayinlandi",
-            "baslik": "Yeni hafta randevu hatırlatması (gönderi)",
-            "permalink": "https://www.instagram.com/p/DfxC1PiCJe7/",
-            "hata": null,
-            "uyari": null,
-            "ust_id": "18"
-        },
-        {
             "id": "18",
             "kaynak_id": "m427986873",
             "tur": "STORY",
