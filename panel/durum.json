@@ -1,18 +1,6 @@
 {
     "paylasimlar": [
         {
-            "id": "12",
-            "kaynak_id": "m427986944",
-            "tur": "POST",
-            "tarih": "2026-11-17 10:00:00",
-            "durum": "yayinlandi",
-            "baslik": "Hangi kirpik stili sana göre?",
-            "permalink": "https://www.instagram.com/p/Df1WNs1DSj_/",
-            "hata": null,
-            "uyari": null,
-            "ust_id": null
-        },
-        {
             "id": "29",
             "kaynak_id": "m427986962",
             "tur": "STORY",
