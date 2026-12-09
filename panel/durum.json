@@ -1,18 +1,6 @@
 {
     "paylasimlar": [
         {
-            "id": "2",
-            "kaynak_id": "m427987056",
-            "tur": "POST",
-            "tarih": "2026-11-18 10:00:00",
-            "durum": "yayinlandi",
-            "baslik": "Tırnak bakımı 5 ipucu",
-            "permalink": "https://www.instagram.com/p/Df37BRTCKu0/",
-            "hata": null,
-            "uyari": null,
-            "ust_id": null
-        },
-        {
             "id": "26",
             "kaynak_id": "m427987072",
             "tur": "STORY",
