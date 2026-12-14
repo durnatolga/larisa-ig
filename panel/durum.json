@@ -1,18 +1,6 @@
 {
     "paylasimlar": [
         {
-            "id": "16",
-            "kaynak_id": "m435263286",
-            "tur": "POST",
-            "tarih": "2026-11-23 10:00:00",
-            "durum": "yayinlandi",
-            "baslik": "İpek kirpik mi, lash lift mi?",
-            "permalink": "https://www.instagram.com/p/DgFF-jvivB_/",
-            "hata": null,
-            "uyari": null,
-            "ust_id": null
-        },
-        {
             "id": "17",
             "kaynak_id": "m435263298",
             "tur": "STORY",
