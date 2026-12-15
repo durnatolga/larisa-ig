@@ -203,6 +203,30 @@
             "hata": null,
             "uyari": null,
             "ust_id": "87"
+        },
+        {
+            "id": "89",
+            "kaynak_id": "k-20261216-1000-kirpik-egitimi-reel",
+            "tur": "REEL",
+            "tarih": "2026-12-16 10:00:00",
+            "durum": "onay",
+            "baslik": "Reels: Kirpik eğitimi (teori → manken → canlı model → sonuç)",
+            "permalink": null,
+            "hata": null,
+            "uyari": null,
+            "ust_id": null
+        },
+        {
+            "id": "90",
+            "kaynak_id": "k-20261216-1005-kirpik-egitimi-reel-stor",
+            "tur": "STORY",
+            "tarih": "2026-12-16 10:05:00",
+            "durum": "onay",
+            "baslik": "Story: Kirpik eğitimi Reels kopyası",
+            "permalink": null,
+            "hata": null,
+            "uyari": null,
+            "ust_id": null
         }
     ],
     "notlar": [
