@@ -1,18 +1,6 @@
 {
     "paylasimlar": [
         {
-            "id": "78",
-            "kaynak_id": "k-20261124-1800-soru-kirpik-derdi",
-            "tur": "STORY",
-            "tarih": "2026-11-24 18:00:00",
-            "durum": "iptal",
-            "baslik": "❓ SORU KUTUSU EKLE: Kirpiğinle ilgili en büyük derdin ne? (Larisa Hanım cevaplar)",
-            "permalink": null,
-            "hata": null,
-            "uyari": null,
-            "ust_id": null
-        },
-        {
             "id": "39",
             "kaynak_id": "k-20261125-1000-kalici-oje",
             "tur": "POST",
