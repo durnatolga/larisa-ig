@@ -434,5 +434,27 @@
   "ai": false,
   "image": "2026-11/s-1130-cilt-bakimi-reel-story.jpg",
   "parent": "k-20261130-1000-cilt-bakimi-reel"
+ },
+ {
+  "date": "2026-12-16T10:00:00+03:00",
+  "type": "REEL",
+  "theme": "Kirpik eğitimi Reels (onay bekliyor)",
+  "kaynak_id": "k-20261216-1000-kirpik-egitimi-reel",
+  "panel": "sizvebiz (kuyruk.json)",
+  "ai": false,
+  "video": "2026-12/r-1215-kirpik-egitimi.mp4",
+  "image": "2026-12/r-1215-kirpik-egitimi-kapak.jpg",
+  "not": "Sohbetle doğrudan yüklenen 7 video (IMG_1708, 1700, 1718, 1813, 2B166D26, 1896, 1916), konu: kirpik eğitimi; panel videosu değil; müzik: yerelde üretilmiş özgün piyano",
+  "onay_bekle": true
+ },
+ {
+  "date": "2026-12-16T10:05:00+03:00",
+  "type": "STORY",
+  "theme": "Kirpik eğitimi Reels story kopyası",
+  "kaynak_id": "k-20261216-1005-kirpik-egitimi-reel-story",
+  "panel": "sizvebiz (kuyruk.json)",
+  "ai": false,
+  "image": "2026-12/s-1215-kirpik-egitimi-reel-story.jpg",
+  "parent": "k-20261216-1000-kirpik-egitimi-reel"
  }
 ]
