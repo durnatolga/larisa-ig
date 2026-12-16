@@ -1,18 +1,6 @@
 {
     "paylasimlar": [
         {
-            "id": "76",
-            "kaynak_id": "k-20261125-1800-canli-kirpik",
-            "tur": "STORY",
-            "tarih": "2026-11-25 18:00:00",
-            "durum": "iptal",
-            "baslik": "Canlı kirpik deneme: Hangi kirpik sana yakışır?",
-            "permalink": null,
-            "hata": null,
-            "uyari": null,
-            "ust_id": null
-        },
-        {
             "id": "85",
             "kaynak_id": "k-20261126-1000-sac-parlaklik-reel",
             "tur": "REEL",
