@@ -1,30 +1,6 @@
 {
     "paylasimlar": [
         {
-            "id": "39",
-            "kaynak_id": "k-20261125-1000-kalici-oje",
-            "tur": "POST",
-            "tarih": "2026-11-25 10:00:00",
-            "durum": "iptal",
-            "baslik": "Kalıcı ojeni uzun süre korumanın 5 yolu",
-            "permalink": null,
-            "hata": null,
-            "uyari": null,
-            "ust_id": null
-        },
-        {
-            "id": "83",
-            "kaynak_id": "k-20261125-1000-fox-eyes-kirpik-reel",
-            "tur": "REEL",
-            "tarih": "2026-11-25 10:00:00",
-            "durum": "onay",
-            "baslik": "Reels: Fox Eyes kirpik adım adım (video 6-9)",
-            "permalink": null,
-            "hata": null,
-            "uyari": null,
-            "ust_id": null
-        },
-        {
             "id": "84",
             "kaynak_id": "k-20261125-1005-fox-eyes-kirpik-reel-sto",
             "tur": "STORY",
