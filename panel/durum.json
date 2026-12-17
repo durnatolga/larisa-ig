@@ -1,30 +1,6 @@
 {
     "paylasimlar": [
         {
-            "id": "85",
-            "kaynak_id": "k-20261126-1000-sac-parlaklik-reel",
-            "tur": "REEL",
-            "tarih": "2026-11-26 10:00:00",
-            "durum": "onay",
-            "baslik": "Reels: Saç botoksu sonrası parlaklık (video 12)",
-            "permalink": null,
-            "hata": null,
-            "uyari": null,
-            "ust_id": null
-        },
-        {
-            "id": "42",
-            "kaynak_id": "k-20261126-1000-cilt-mitleri",
-            "tur": "POST",
-            "tarih": "2026-11-26 10:00:00",
-            "durum": "iptal",
-            "baslik": "Cilt bakımında mit mi, gerçek mi?",
-            "permalink": null,
-            "hata": null,
-            "uyari": null,
-            "ust_id": null
-        },
-        {
             "id": "86",
             "kaynak_id": "k-20261126-1005-sac-parlaklik-reel-story",
             "tur": "STORY",
