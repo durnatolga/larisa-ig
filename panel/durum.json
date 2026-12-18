@@ -1,18 +1,6 @@
 {
     "paylasimlar": [
         {
-            "id": "81",
-            "kaynak_id": "k-20261127-1935-sac-botoksu-reel-story",
-            "tur": "STORY",
-            "tarih": "2026-11-27 19:35:00",
-            "durum": "iptal",
-            "baslik": "Saç botoksu önce/sonra (reels story)",
-            "permalink": null,
-            "hata": null,
-            "uyari": null,
-            "ust_id": "80"
-        },
-        {
             "id": "87",
             "kaynak_id": "k-20261130-1000-cilt-bakimi-reel",
             "tur": "REEL",
