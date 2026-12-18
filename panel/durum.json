@@ -1,18 +1,6 @@
 {
     "paylasimlar": [
         {
-            "id": "80",
-            "kaynak_id": "k-20261127-1930-sac-botoksu-reel",
-            "tur": "REEL",
-            "tarih": "2026-11-27 19:30:00",
-            "durum": "iptal",
-            "baslik": "Saç botoksu önce/sonra (salon videosu, sonuçla açılan kurgu)",
-            "permalink": null,
-            "hata": null,
-            "uyari": null,
-            "ust_id": null
-        },
-        {
             "id": "81",
             "kaynak_id": "k-20261127-1935-sac-botoksu-reel-story",
             "tur": "STORY",
