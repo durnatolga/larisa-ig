@@ -1,18 +1,6 @@
 {
     "paylasimlar": [
         {
-            "id": "82",
-            "kaynak_id": "k-20261127-1800-anket-sac-derdi",
-            "tur": "STORY",
-            "tarih": "2026-11-27 18:00:00",
-            "durum": "iptal",
-            "baslik": "📊 ANKET EKLE: Saç bakımında en büyük derdin hangisi? — Kabarma / Kırılma",
-            "permalink": null,
-            "hata": null,
-            "uyari": null,
-            "ust_id": null
-        },
-        {
             "id": "80",
             "kaynak_id": "k-20261127-1930-sac-botoksu-reel",
             "tur": "REEL",
