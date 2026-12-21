@@ -1,18 +1,6 @@
 {
     "paylasimlar": [
         {
-            "id": "88",
-            "kaynak_id": "k-20261130-1005-cilt-bakimi-reel-story",
-            "tur": "STORY",
-            "tarih": "2026-11-30 10:05:00",
-            "durum": "onay",
-            "baslik": "Story: Cilt bakımı Reels kopyası",
-            "permalink": null,
-            "hata": null,
-            "uyari": null,
-            "ust_id": "87"
-        },
-        {
             "id": "89",
             "kaynak_id": "k-20261216-1000-kirpik-egitimi-reel",
             "tur": "REEL",
