@@ -49,30 +49,6 @@
     ],
     "videolar": [
         {
-            "id": "13",
-            "github_yol": "https://github.com/durnatolga/larisa-ig/releases/download/gelen/v13-20261125_001429_6798248b.mov",
-            "konu": "Cilt bakımı",
-            "notu": "Birleştirilecek video 1/5",
-            "yukleyen": null,
-            "durum": "kullanildi",
-            "acil": "1",
-            "grup": "gmwv6z2p1ukel",
-            "kaynak_id": "k-20261130-1000-cilt-bakimi-reel",
-            "tarih": "2026-11-25 00:14:34"
-        },
-        {
-            "id": "14",
-            "github_yol": "https://github.com/durnatolga/larisa-ig/releases/download/gelen/v14-20261125_001453_824a98dc.mov",
-            "konu": "Cilt bakımı",
-            "notu": "Birleştirilecek video 2/5",
-            "yukleyen": null,
-            "durum": "kullanildi",
-            "acil": "1",
-            "grup": "gmwv6z2p1ukel",
-            "kaynak_id": "k-20261130-1000-cilt-bakimi-reel",
-            "tarih": "2026-11-25 00:14:53"
-        },
-        {
             "id": "15",
             "github_yol": "https://github.com/durnatolga/larisa-ig/releases/download/gelen/v15-20261125_001533_f718e198.mov",
             "konu": "Cilt bakımı",
