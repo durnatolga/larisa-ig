@@ -49,30 +49,6 @@
     ],
     "videolar": [
         {
-            "id": "11",
-            "github_yol": "https://github.com/durnatolga/larisa-ig/releases/download/gelen/v11-20261124_225516_af98f040.mov",
-            "konu": "4 – Uygulama yakın çekim",
-            "notu": null,
-            "yukleyen": null,
-            "durum": "kullanildi",
-            "acil": "1",
-            "grup": null,
-            "kaynak_id": "k-20261127-1930-sac-botoksu-reel",
-            "tarih": "2026-11-24 22:55:19"
-        },
-        {
-            "id": "12",
-            "github_yol": "https://github.com/durnatolga/larisa-ig/releases/download/gelen/v12-20261124_225609_b248ab08.mov",
-            "konu": "Saç işlemi",
-            "notu": null,
-            "yukleyen": null,
-            "durum": "kullanildi",
-            "acil": "1",
-            "grup": null,
-            "kaynak_id": "k-20261126-1000-sac-parlaklik-reel",
-            "tarih": "2026-11-24 22:56:12"
-        },
-        {
             "id": "13",
             "github_yol": "https://github.com/durnatolga/larisa-ig/releases/download/gelen/v13-20261125_001429_6798248b.mov",
             "konu": "Cilt bakımı",
